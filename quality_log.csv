@@ -1,0 +1,16 @@
+metric,value
+input_file,retail-sales-raw.csv
+original_rows,525
+exact_duplicate_rows_removed,25
+rows_after_exact_duplicate_removal,500
+duplicate_order_ids_after_exact_duplicate_removal,0
+invalid_date_rows,10
+missing_unit_price_rows,8
+rows_with_both_date_and_price_issues,1
+quarantined_unique_rows,17
+accepted_clean_rows,483
+returned_rows_in_clean_output,39
+non_returned_rows_with_sales_calculated,444
+sales_amount_total_non_returned,699180.0
+reconciliation_check,True
+notes,"[""Raw input was not modified."", ""Only complete exact duplicate rows were removed; first occurrence retained."", ""Repeated order IDs were audited separately and not removed solely because IDs matched."", ""Rows with invalid dates or missing unit_price were quarantined."", ""Category labels were stripped and converted to title case."", ""Returned records remain in clean output with sales_amount set to 0."", ""No missing unit_price or invalid date values remain in clean output.""]"
